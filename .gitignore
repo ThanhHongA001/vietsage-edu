@@ -1,0 +1,12 @@
+# Project-level ignores
+vietsage-edu_api/logs/
+*.log
+*.log.gz
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
